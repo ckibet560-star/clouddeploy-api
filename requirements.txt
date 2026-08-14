@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlmodel
+psycopg2-binary
+python-dotenv
+bcrypt
+python-jose[cryptography]
+python-multipart
+pytest
+pytest-asyncio
+httpx
+flake8
+black
